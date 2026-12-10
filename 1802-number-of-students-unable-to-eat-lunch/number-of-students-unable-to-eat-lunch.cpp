@@ -6,18 +6,18 @@ public:
             q.push(students[i]);
         }
 
-        int rotations=0;
+        int count=0;
         int i=0;
-        while(!q.empty() && rotations<q.size()){
-            int x= q.front();
-            q.pop();
-            if(x==sandwiches[i]){
-                i++;
-                rotations=0;
-            }else{
-                q.push(x);
-                rotations++;
-            }
+        while(!q.empty() && count<q.size()){
+                int x=q.front();
+                q.pop();
+                if(x==sandwiches[i]){
+                    i++;
+                    count=0;
+                }else{
+                    q.push(x);
+                    count++;
+                }
         }
 
         return q.size();
