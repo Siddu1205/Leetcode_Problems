@@ -7,13 +7,14 @@ public:
         for(int r=0;r<nums.size();r++){
             set.insert(nums[r]);
 
-            if(r-l+1>k){
-                set.erase(set.find(nums[l]));
-                l++;
-            }
+           
             
             if(r-l+1==k){
                 ans.push_back(*set.rbegin());
+            }
+             if(r-l+1>=k){
+                set.erase(set.find(nums[l]));
+                l++;
             }
             
         }
