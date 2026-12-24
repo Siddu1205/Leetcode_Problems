@@ -16,8 +16,11 @@ public:
                 }
                 l++;
             }
-
-            maxi=max(ans,maxi);
+            
+            if(r-l+1==k){
+                maxi=max(ans,maxi);
+            }
+            
         }
         return maxi;
     }
